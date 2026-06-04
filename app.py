@@ -543,7 +543,7 @@ with tab1:
                 fig3.add_trace(go.Scatter(
                     x=hourly['hour'], y=hourly[sent],
                     name=sent.upper(), line=dict(color=color, width=2.5),
-                    fill='tozeroy', fillcolor=color.replace(')', ',0.07)').replace('rgb', 'rgba') if 'rgb' in color else color + '12',
+                    fill='tozeroy',
                     mode='lines+markers', marker=dict(size=5)
                 ))
         fig3.update_layout(
